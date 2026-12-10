@@ -102,5 +102,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.12
+  },
+  {
+    "keyword": "which battery charger works with lithium power tools",
+    "title": "Which Battery Charger Works with Lithium Power Tools: Guide",
+    "description": "Which battery charger works with lithium power tools? Learn to match platform, voltage and chemistry, plus what charger features mean before you buy.",
+    "file": "which-battery-charger-works-with-lithium-power-tools.html",
+    "date": "2026-12-10",
+    "archetype": "buying_guide",
+    "archetype_confidence": 0.64,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.26
   }
 ]
