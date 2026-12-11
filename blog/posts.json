@@ -116,5 +116,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.26
+  },
+  {
+    "keyword": "how to store power tools in small garage",
+    "title": "How to Store Power Tools in Small Garage: Simple Steps",
+    "description": "Learn how to store power tools in small garage spaces with a clear step-by-step plan: wall zones, battery care, cord control and safety checks.",
+    "file": "how-to-store-power-tools-in-small-garage.html",
+    "date": "2026-12-11",
+    "archetype": "how_to",
+    "archetype_confidence": 0.73,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.25
   }
 ]
