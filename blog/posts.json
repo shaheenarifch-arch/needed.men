@@ -137,5 +137,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.25
+  },
+  {
+    "keyword": "best cordless drill for home",
+    "title": "Best Cordless Drill for Home: Kits and Buying Tips",
+    "description": "Looking for the best cordless drill for home use? Compare two VEVOR tool kits with drills, plus drill types and a buyer's checklist before you shop.",
+    "file": "best-cordless-drill-for-home.html",
+    "date": "2026-12-18",
+    "archetype": "best_products",
+    "archetype_confidence": 0.97,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.12
   }
 ]
