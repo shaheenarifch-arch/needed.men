@@ -1,0 +1,10 @@
+@font-face{font-family:Archivo;src:url(/assets/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+/* Header, footer and type for blog posts and small pages: same navy look as the home page. */
+:root{--font-body:Archivo,Arial,sans-serif;--font-heading:Archivo,Arial,sans-serif}
+body{font-family:Archivo,Arial,sans-serif}
+h1,h2,h3{font-weight:800;font-stretch:108%;letter-spacing:-.015em}
+.bb-header{background:#0a1f44;border-bottom:0}
+.bb-logo,.bb-nav a{color:#fff}.bb-logo{font-weight:900;font-stretch:125%}.bb-nav a:hover{background:#15356b}
+.fs-footer{background:#0a1f44;color:#dbe6f8;border-top:0}
+.fs-footer .fs-nl button{background:#fff!important;color:#0a1f44!important}
+:focus-visible{outline:3px solid #2f6fdb;outline-offset:3px}
