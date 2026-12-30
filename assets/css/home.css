@@ -32,8 +32,8 @@
 .row li{flex:0 0 206px;scroll-snap-align:start}
 .well{display:block;color:inherit;text-decoration:none}.well img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:8px;border:4px solid var(--under)}.well:hover img{border-color:var(--deep)}
 .n{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:12px 0 0;font:600 16px/1.3 Archivo,Arial,sans-serif;letter-spacing:0}.p{display:block;margin-top:4px;color:var(--soft)}
-#amazon-picks li{display:flex}#amazon-picks .well{display:flex;flex-direction:column;width:100%}#amazon-picks img{object-fit:cover}
-.buy{margin-top:auto;display:block;padding:11px 6px;background:var(--enamel);color:#fff;border-radius:4px;text-align:center;font-size:15px;font-weight:700}#amazon-picks .n{margin-bottom:10px}.well:hover .buy{background:var(--deep)}
+.row li.az{display:flex}.az .well{display:flex;flex-direction:column;width:100%}.az img{object-fit:cover!important}
+.buy{margin-top:auto;display:block;padding:11px 6px;background:var(--enamel);color:#fff;border-radius:4px;text-align:center;font-size:15px;font-weight:700}.az .n{margin-bottom:10px}.well:hover .buy{background:var(--deep)}
 .best{margin:4px 4px 0}
 .note{margin:12px 4px 0;font-size:15px;color:var(--soft)}
 .below{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);padding:84px 0}.below section{scroll-margin-top:90px}.below h2{margin:0 0 18px;font-size:34px;line-height:1.1}
