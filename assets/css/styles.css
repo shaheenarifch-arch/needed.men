@@ -105,3 +105,4 @@ footer .disclosure{border-color:#3b5a94;font-size:.88rem}
 :focus-visible{outline:3px solid #2f6fdb;outline-offset:3px}footer :focus-visible,.newsletter :focus-visible{outline-color:#fff}
 @media(max-width:980px) and (min-width:801px){.navlinks{gap:16px}.navlinks a{font-size:.92rem}}
 .page .answer strong{color:inherit}.page .answer{background:#e6eefa;color:#0a1f44}.page .answer p{color:inherit}
+.brand{display:inline-flex;align-items:center;gap:10px}.brand img{width:34px;height:34px;flex:none}
